@@ -41,6 +41,11 @@ public class Items
 
     }
 
+    public void display()
+    {
+         Console.WriteLine($"_________________________\nItem Id  : {Id}\nItem Name : {Name}\nItem Quantity : {Quantity}\nItem Price : Rs. {Price}\nItem Cateogory : {Category}\n_________________________");
+    }
+
     public int addStock(int n)
     {
         Quantity += n;
