@@ -1,0 +1,14 @@
+C:\Users\AMD\chash\Ecart\bin\Debug\net8.0\Ecart.exe
+C:\Users\AMD\chash\Ecart\bin\Debug\net8.0\Ecart.deps.json
+C:\Users\AMD\chash\Ecart\bin\Debug\net8.0\Ecart.runtimeconfig.json
+C:\Users\AMD\chash\Ecart\bin\Debug\net8.0\Ecart.dll
+C:\Users\AMD\chash\Ecart\bin\Debug\net8.0\Ecart.pdb
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.AssemblyInfoInputs.cache
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.AssemblyInfo.cs
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.csproj.CoreCompileInputs.cache
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.dll
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\refint\Ecart.dll
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.pdb
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\Ecart.genruntimeconfig.cache
+C:\Users\AMD\chash\Ecart\obj\Debug\net8.0\ref\Ecart.dll
